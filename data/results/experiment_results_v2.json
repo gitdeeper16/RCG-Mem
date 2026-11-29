@@ -1,0 +1,470 @@
+{
+  "SEQ-F1a-S1_A": {
+    "sequence": "SEQ-F1a-S1",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1a-S1_B": {
+    "sequence": "SEQ-F1a-S1",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1a-S1_C": {
+    "sequence": "SEQ-F1a-S1",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1b-S1_A": {
+    "sequence": "SEQ-F1b-S1",
+    "system": "A",
+    "metrics": {
+      "FMRR": 1.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1b-S1_B": {
+    "sequence": "SEQ-F1b-S1",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1b-S1_C": {
+    "sequence": "SEQ-F1b-S1",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1c-S2_A": {
+    "sequence": "SEQ-F1c-S2",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.5,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1c-S2_B": {
+    "sequence": "SEQ-F1c-S2",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F1c-S2_C": {
+    "sequence": "SEQ-F1c-S2",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F2a-S1_A": {
+    "sequence": "SEQ-F2a-S1",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F2a-S1_B": {
+    "sequence": "SEQ-F2a-S1",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F2a-S1_C": {
+    "sequence": "SEQ-F2a-S1",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 0.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 0.5
+    }
+  },
+  "SEQ-F2b-S1_A": {
+    "sequence": "SEQ-F2b-S1",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 0.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 0.5
+    }
+  },
+  "SEQ-F2b-S1_B": {
+    "sequence": "SEQ-F2b-S1",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F2b-S1_C": {
+    "sequence": "SEQ-F2b-S1",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 0.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 0.5
+    }
+  },
+  "SEQ-F2c-S1_A": {
+    "sequence": "SEQ-F2c-S1",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 0.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 0.5
+    }
+  },
+  "SEQ-F2c-S1_B": {
+    "sequence": "SEQ-F2c-S1",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F2c-S1_C": {
+    "sequence": "SEQ-F2c-S1",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 0.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 0.5
+    }
+  },
+  "SEQ-F3a-S2_A": {
+    "sequence": "SEQ-F3a-S2",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F3a-S2_B": {
+    "sequence": "SEQ-F3a-S2",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F3a-S2_C": {
+    "sequence": "SEQ-F3a-S2",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F3b-S3_A": {
+    "sequence": "SEQ-F3b-S3",
+    "system": "A",
+    "metrics": {
+      "FMRR": 1.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F3b-S3_B": {
+    "sequence": "SEQ-F3b-S3",
+    "system": "B",
+    "metrics": {
+      "FMRR": 1.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F3b-S3_C": {
+    "sequence": "SEQ-F3b-S3",
+    "system": "C",
+    "metrics": {
+      "FMRR": 1.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F3c-S1_A": {
+    "sequence": "SEQ-F3c-S1",
+    "system": "A",
+    "metrics": {
+      "FMRR": 1.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 0.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 0.5
+    }
+  },
+  "SEQ-F3c-S1_B": {
+    "sequence": "SEQ-F3c-S1",
+    "system": "B",
+    "metrics": {
+      "FMRR": 1.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F3c-S1_C": {
+    "sequence": "SEQ-F3c-S1",
+    "system": "C",
+    "metrics": {
+      "FMRR": 1.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4a-S2_A": {
+    "sequence": "SEQ-F4a-S2",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 1.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4a-S2_B": {
+    "sequence": "SEQ-F4a-S2",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 1.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4a-S2_C": {
+    "sequence": "SEQ-F4a-S2",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4b-S2_A": {
+    "sequence": "SEQ-F4b-S2",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.5,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4b-S2_B": {
+    "sequence": "SEQ-F4b-S2",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.5,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4b-S2_C": {
+    "sequence": "SEQ-F4b-S2",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4c-S2_A": {
+    "sequence": "SEQ-F4c-S2",
+    "system": "A",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 1.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4c-S2_B": {
+    "sequence": "SEQ-F4c-S2",
+    "system": "B",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 1.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 0.0,
+      "AP": 1.0
+    }
+  },
+  "SEQ-F4c-S2_C": {
+    "sequence": "SEQ-F4c-S2",
+    "system": "C",
+    "metrics": {
+      "FMRR": 0.0,
+      "MCR": 0.0,
+      "CUR": 1.0,
+      "EPR_in": 1.0,
+      "EPR_out": 0.0,
+      "RSR": 1.0,
+      "AP": 1.0
+    }
+  }
+}

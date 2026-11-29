@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "RCG-Mem: Towards Reliable and Governable Adaptive Neural Memory"
+version: 0.1.0
+date-released: 2026-11-28
+authors:
+  - family-names: "Baladi"
+    given-names: "Samir"
+    orcid: "https://orcid.org/0009-0003-8903-0029"
+    affiliation: "Ronin Institute / Rite of Renaissance"
+license: CC-BY-4.0
+repository-code: "https://github.com/gitdeeper16/RCG-Mem"
+doi: "10.5281/zenodo.24632013"
+identifiers:
+  - type: doi
+    value: 10.17605/OSF.IO/3AXHR
+    description: "OSF Preregistration"
+  - type: doi
+    value: 10.6084/m9.figshare.35148325
+url: "https://doi.org/10.5281/zenodo.24632013"
+abstract: |
+  RCG-Mem is a research project investigating the reliability, consistency, and governance of adaptive neural memory in autonomous agent systems.
+keywords:
+  - adaptive memory
+  - reliability
+  - consistency
+  - governance
+  - multi-agent systems
+  - Aether family

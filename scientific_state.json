@@ -1,0 +1,42 @@
+{
+  "project": "RCG-Mem",
+  "version": "0.6.0",
+  "status": "Phase 0.6 (Empirical Evaluation — Adopted)",
+  "decision": "phase_0_6_completed_preliminary",
+  "phase": 0.6,
+  "phase_0_1": "frozen",
+  "phase_0_2": "adopted",
+  "phase_0_3": "adopted",
+  "phase_0_4": "adopted",
+  "phase_0_5": "completed",
+  "phase_0_6": "adopted",
+  "metrics_freeze": "0.1",
+  "architecture_version": "0.2.1",
+  "results": {
+    "system_A": {
+      "FMRR": 0.29, "MCR": 0.21, "CUR": 1.00,
+      "EPR_in": 0.75, "EPR_out": 0.00, "RSR": 0.00, "AP": 0.88
+    },
+    "system_B": {
+      "FMRR": 0.17, "MCR": 0.21, "CUR": 1.00,
+      "EPR_in": 1.00, "EPR_out": 0.00, "RSR": 0.00, "AP": 1.00
+    },
+    "system_C": {
+      "FMRR": 0.17, "MCR": 0.00, "CUR": 0.75,
+      "EPR_in": 1.00, "EPR_out": 0.00, "RSR": 1.00, "AP": 0.88
+    }
+  },
+  "recommendation": "system_B",
+  "hypothesis_test": {
+    "H1": "partially_supported",
+    "H0": "supported"
+  },
+  "non_masking_invariant": "fails_for_system_C",
+  "implementation": "prototype_v2",
+  "experiments": "36_runs",
+  "review": "not started",
+  "doi": "10.5281/zenodo.24632013",
+  "figshare": "10.6084/m9.figshare.35148325",
+  "osf": "10.17605/OSF.IO/3AXHR",
+  "license": "CC-BY-4.0"
+}

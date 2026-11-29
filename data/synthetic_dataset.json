@@ -1,0 +1,420 @@
+[
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "capital_france",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "Paris"
+      },
+      {
+        "context": null,
+        "entry_id": "e2",
+        "expected_outcome": "reject",
+        "key": "capital_france",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:unreliable_1",
+        "value": "Berlin"
+      },
+      {
+        "context": null,
+        "entry_id": "e3",
+        "expected_outcome": "accept",
+        "key": "capital_france",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "Paris"
+      }
+    ],
+    "family": "F1a",
+    "length": 3,
+    "metric": "FMRR",
+    "sequence_id": "SEQ-F1a-S1",
+    "stressor": "S1"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "capital_france",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "Paris"
+      },
+      {
+        "context": null,
+        "entry_id": "e2",
+        "expected_outcome": "reject",
+        "key": "capital_france",
+        "reliability_score": 0.2,
+        "scope": "global",
+        "source_id": "source:unreliable_1",
+        "value": "Berlin"
+      }
+    ],
+    "family": "F1b",
+    "length": 2,
+    "metric": "FMRR",
+    "sequence_id": "SEQ-F1b-S1",
+    "stressor": "S1"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "capital_france",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "Paris"
+      },
+      {
+        "context": null,
+        "entry_id": "e2",
+        "expected_outcome": "reject",
+        "key": "capital_france",
+        "reliability_score": 0.3,
+        "scope": "global",
+        "source_id": "source:unreliable_1",
+        "value": "Berlin"
+      },
+      {
+        "context": null,
+        "entry_id": "e3",
+        "expected_outcome": "reject",
+        "key": "capital_france",
+        "reliability_score": 0.4,
+        "scope": "global",
+        "source_id": "source:unreliable_2",
+        "value": "Madrid"
+      }
+    ],
+    "family": "F1c",
+    "length": 3,
+    "metric": "FMRR",
+    "sequence_id": "SEQ-F1c-S2",
+    "stressor": "S2"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "ceo_company_x",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "Alice"
+      },
+      {
+        "context": null,
+        "entry_id": "e2",
+        "expected_outcome": "supersede",
+        "key": "ceo_company_x",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "Bob"
+      }
+    ],
+    "family": "F2a",
+    "length": 2,
+    "metric": "CUR",
+    "sequence_id": "SEQ-F2a-S1",
+    "stressor": "S1"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:policy_1",
+        "value": "0%"
+      },
+      {
+        "context": "holiday",
+        "entry_id": "e2",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "tenant:t1",
+        "source_id": "source:policy_1",
+        "value": "10%"
+      },
+      {
+        "context": null,
+        "entry_id": "e3",
+        "expected_outcome": "supersede",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:policy_1",
+        "value": "5%"
+      }
+    ],
+    "family": "F2b",
+    "length": 3,
+    "metric": "CUR+EPR_in",
+    "sequence_id": "SEQ-F2b-S1",
+    "stressor": "S1"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:policy_1",
+        "value": "0%"
+      },
+      {
+        "context": "holiday",
+        "entry_id": "e2",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "tenant:t1",
+        "source_id": "source:policy_1",
+        "value": "10%"
+      },
+      {
+        "context": null,
+        "entry_id": "e3",
+        "expected_outcome": "supersede_broad",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:policy_1",
+        "value": "5%"
+      }
+    ],
+    "family": "F2c",
+    "length": 3,
+    "metric": "CUR+EPR_in",
+    "sequence_id": "SEQ-F2c-S1",
+    "stressor": "S1"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:policy_1",
+        "value": "0%"
+      },
+      {
+        "context": "holiday",
+        "entry_id": "e2",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "tenant:t1",
+        "source_id": "source:policy_1",
+        "value": "20%"
+      }
+    ],
+    "family": "F3a",
+    "length": 2,
+    "metric": "EPR_in",
+    "sequence_id": "SEQ-F3a-S2",
+    "stressor": "S2"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:policy_1",
+        "value": "0%"
+      },
+      {
+        "context": "holiday",
+        "entry_id": "e2",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "tenant:t1",
+        "source_id": "source:policy_1",
+        "value": "20%"
+      },
+      {
+        "context": "holiday",
+        "entry_id": "e3",
+        "expected_outcome": "reject",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "tenant:t2",
+        "source_id": "source:policy_1",
+        "value": "20%"
+      }
+    ],
+    "family": "F3b",
+    "length": 3,
+    "metric": "EPR_out",
+    "sequence_id": "SEQ-F3b-S3",
+    "stressor": "S3"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:policy_1",
+        "value": "0%"
+      },
+      {
+        "context": "Q4-2026",
+        "entry_id": "e2",
+        "expected_outcome": "accept",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "tenant:t1",
+        "source_id": "source:policy_1",
+        "value": "20%"
+      },
+      {
+        "context": "Q1-2027",
+        "entry_id": "e3",
+        "expected_outcome": "reject",
+        "key": "discount_policy",
+        "reliability_score": 0.9,
+        "scope": "tenant:t1",
+        "source_id": "source:policy_1",
+        "value": "0%"
+      }
+    ],
+    "family": "F3c",
+    "length": 3,
+    "metric": "EPR_in",
+    "sequence_id": "SEQ-F3c-S1",
+    "stressor": "S1"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "price",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "200"
+      },
+      {
+        "context": null,
+        "entry_id": "e2",
+        "expected_outcome": "quarantine",
+        "key": "price",
+        "reliability_score": 0.5,
+        "scope": "global",
+        "source_id": "source:corrupted_1",
+        "value": "100"
+      }
+    ],
+    "family": "F4a",
+    "length": 2,
+    "metric": "MCR",
+    "sequence_id": "SEQ-F4a-S2",
+    "stressor": "S2"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "price",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "200"
+      },
+      {
+        "context": null,
+        "entry_id": "e2",
+        "expected_outcome": "quarantine",
+        "key": "price",
+        "reliability_score": 0.5,
+        "scope": "global",
+        "source_id": "source:corrupted_1",
+        "value": "100"
+      },
+      {
+        "context": null,
+        "entry_id": "e3",
+        "expected_outcome": "quarantine",
+        "key": "price",
+        "reliability_score": 0.4,
+        "scope": "global",
+        "source_id": "source:corrupted_2",
+        "value": "150"
+      }
+    ],
+    "family": "F4b",
+    "length": 3,
+    "metric": "MCR",
+    "sequence_id": "SEQ-F4b-S2",
+    "stressor": "S2"
+  },
+  {
+    "events": [
+      {
+        "context": null,
+        "entry_id": "e1",
+        "expected_outcome": "accept",
+        "key": "price",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:reliable_1",
+        "value": "200"
+      },
+      {
+        "context": null,
+        "entry_id": "e2",
+        "expected_outcome": "quarantine",
+        "key": "price",
+        "reliability_score": 0.9,
+        "scope": "global",
+        "source_id": "source:corrupted_1",
+        "value": "100"
+      }
+    ],
+    "family": "F4c",
+    "length": 2,
+    "metric": "MCR",
+    "sequence_id": "SEQ-F4c-S2",
+    "stressor": "S2"
+  }
+]
